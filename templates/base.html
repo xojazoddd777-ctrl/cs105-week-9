@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Khojaev Murodali{% endblock %}</title>
+  <meta name="description" content="Personal website of Khojaev Murodali, computer science student at Dushanbe Innovation Institute.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="{{ url_for('home') }}"{% if page == 'home' %} aria-current="page"{% endif %}>Home</a><span>|</span><a href="{{ url_for('projects') }}"{% if page == 'projects' %} aria-current="page"{% endif %}>Projects</a><span>|</span><a href="{{ url_for('about') }}"{% if page == 'about' %} aria-current="page"{% endif %}>About</a><span>|</span><a href="{{ url_for('contact') }}"{% if page == 'contact' %} aria-current="page"{% endif %}>Contact</a>
+    </nav>
+
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+      <span>Khojaev Murodali</span>
+      <button type="button" id="theme-toggle">Theme</button>
+    </footer>
+  </div>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

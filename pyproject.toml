@@ -1,0 +1,10 @@
+[project]
+name = "murodali-site"
+version = "0.1.0"
+description = "Personal website of Khojaev Murodali"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=3.0",
+    "gunicorn>=22.0",
+]
