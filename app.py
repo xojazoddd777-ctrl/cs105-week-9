@@ -2,7 +2,7 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-GITHUB_URL = "https://github.com/xojazoddd777"
+GITHUB_URL = "https://github.com/xojazoddd777-ctrl"
 
 # Add your repositories here, for example:
 # {"name": "repo-name", "description": "One line about it.", "url": GITHUB_URL + "/repo-name"},
